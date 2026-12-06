@@ -19,7 +19,7 @@ usage-
 
 Common UseCases:
 
-    -Customer support bots: Answering questions using up-to-date help centers, manuals, and policy docs.
+    - Customer support bots: Answering questions using up-to-date help centers, manuals, and policy docs.
     - Internal knowledge assistants: Helping employees search company wikis, SOPs, and project notes.
     - Domain research & analysis: Querying legal filings, medical literature, or coding tutorials with source context.
 
